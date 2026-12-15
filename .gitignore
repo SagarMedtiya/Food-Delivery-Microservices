@@ -1,0 +1,24 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Notepad++ backups
+nppBackup/
+
+# Build output
+target/
+**/target/
+*.class
+*.jar
+*.war
+
+# Logs & env
+*.log
+.env
+**/application-local.properties
+**/application-local.yml
+
+# OS
+.DS_Store
+Thumbs.db
